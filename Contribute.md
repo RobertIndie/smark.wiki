@@ -2,6 +2,13 @@
 1. Fork repository.
 2. Enable actions.
 
+## Clone to local file system
+
+Note: For WSL developer, you should set your filemode to false once cloned:
+```shell
+git config core.filemode false
+```
+
 ## New branch
 1. In your local repository or your forked repository, create a new branch.
 ```shell
