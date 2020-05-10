@@ -4,6 +4,11 @@
 
 ## Clone to local file system
 
+Init Submodule repo:
+```bash
+git submodule update --init --recursive
+```
+
 Note: For WSL developer, you should set your filemode to false once cloned:
 ```bash
 git config core.filemode false
